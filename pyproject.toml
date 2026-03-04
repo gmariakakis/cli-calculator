@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "cli-calculator"
+version = "0.1.0"
+description = "A command-line calculator"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+calculator = "calculator.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
